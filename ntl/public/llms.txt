@@ -1,0 +1,17 @@
+# NTL Dental Clinic
+
+> NTL Dental Clinic ("ԷՆ ՏԵ ԷԼ" ատամնաբուժարան / стоматологическая клиника «ЭН ТЕ ЭЛ») is a family and children's dental clinic in Yerevan, Armenia, open since 2006.
+
+- Address: 38 Komitas Ave, Arabkir district, Yerevan 0051, Armenia
+- Phone: +374 10 22 18 12
+- Opening hours: Monday–Saturday 09:30–20:30; Sunday closed
+- Patients: adults and children
+- Services: general (therapeutic) dentistry, pediatric dentistry, professional cleaning, prosthetics (crowns, bridges, dentures), dental implants, oral surgery including wisdom-tooth extraction, orthodontics (braces, aligners), teeth whitening
+- Booking: by phone or via Facebook
+- Facebook: https://www.facebook.com/NTLdentalclinic/
+
+## Pages
+
+- [Հայերեն (Armenian)](/hy): main page in Armenian
+- [Русский (Russian)](/ru): main page in Russian
+- [English](/en): main page in English
